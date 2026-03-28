@@ -1,0 +1,86 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  darkMode: "class",
+  theme: {
+    extend: {
+      colors: {
+        "secondary-fixed": "var(--color-secondary-fixed)",
+        "inverse-primary": "var(--color-inverse-primary)",
+        "on-primary-fixed-variant": "var(--color-on-primary-fixed-variant)",
+        "error": "var(--color-error)",
+        "on-secondary": "var(--color-on-secondary)",
+        "on-surface-variant": "var(--color-on-surface-variant)",
+        "surface-container-low": "var(--color-surface-container-low)",
+        "surface-container-high": "var(--color-surface-container-high)",
+        "tertiary-fixed": "var(--color-tertiary-fixed)",
+        "on-tertiary-fixed-variant": "var(--color-on-tertiary-fixed-variant)",
+        "on-primary": "var(--color-on-primary)",
+        "on-background": "var(--color-on-background)",
+        "outline-variant": "var(--color-outline-variant)",
+        "on-primary-fixed": "var(--color-on-primary-fixed)",
+        "on-error-container": "var(--color-on-error-container)",
+        "surface-tint": "var(--color-surface-tint)",
+        "secondary-container": "var(--color-secondary-container)",
+        "on-surface": "var(--color-on-surface)",
+        "primary-container": "var(--color-primary-container)",
+        "on-secondary-container": "var(--color-on-secondary-container)",
+        "primary-fixed": "var(--color-primary-fixed)",
+        "on-tertiary-container": "var(--color-on-tertiary-container)",
+        "surface-container-lowest": "var(--color-surface-container-lowest)",
+        "on-secondary-fixed": "var(--color-on-secondary-fixed)",
+        "on-secondary-fixed-variant": "var(--color-on-secondary-fixed-variant)",
+        "surface-container-highest": "var(--color-surface-container-highest)",
+        "background": "var(--color-background)",
+        "inverse-surface": "var(--color-inverse-surface)",
+        "on-primary-container": "var(--color-on-primary-container)",
+        "surface-variant": "var(--color-surface-variant)",
+        "inverse-on-surface": "var(--color-inverse-on-surface)",
+        "secondary": "var(--color-secondary)",
+        "outline": "var(--color-outline)",
+        "surface": "var(--color-surface)",
+        "surface-bright": "var(--color-surface-bright)",
+        "error-container": "var(--color-error-container)",
+        "on-error": "var(--color-on-error)",
+        "on-tertiary-fixed": "var(--color-on-tertiary-fixed)",
+        "tertiary-container": "var(--color-tertiary-container)",
+        "tertiary-fixed-dim": "var(--color-tertiary-fixed-dim)",
+        "surface-dim": "var(--color-surface-dim)",
+        "on-tertiary": "var(--color-on-tertiary)",
+        "surface-container": "var(--color-surface-container)",
+        "tertiary": "var(--color-tertiary)",
+        "primary-fixed-dim": "var(--color-primary-fixed-dim)",
+        "secondary-fixed-dim": "var(--color-secondary-fixed-dim)",
+        "primary": "var(--color-primary)",
+        "void-blue": "var(--color-void-blue)",
+        "neon-green": "var(--color-neon-green)",
+        "matte-black": "var(--color-matte-black)",
+        "bone": "var(--color-bone)"
+      },
+      fontFamily: {
+        "headline": ["Space Grotesk", "sans-serif"],
+        "body": ["Inter", "sans-serif"],
+        "label": ["Space Grotesk", "sans-serif"],
+        "bebas": ["Bebas Neue", "sans-serif"],
+        "space": ["Space Mono", "monospace"],
+        "dm": ["DM Mono", "monospace"]
+      },
+      borderRadius: {
+        "DEFAULT": "0.25rem",
+        "lg": "0.5rem",
+        "xl": "0.75rem",
+        "full": "9999px"
+      },
+      backgroundImage: {
+        'noise': "url(\"data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E\")"
+      }
+    },
+  },
+  plugins: [
+    require('@tailwindcss/forms'),
+    require('@tailwindcss/container-queries'),
+  ],
+}

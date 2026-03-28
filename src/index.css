@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-secondary-fixed: #b1f73c;
+  --color-inverse-primary: #473cf7;
+  --color-on-primary-fixed-variant: #2a0ce2;
+  --color-error: #ffb4ab;
+  --color-on-secondary: #223600;
+  --color-on-surface-variant: #c7c4d9;
+  --color-surface-container-low: #1c1b1b;
+  --color-surface-container-high: #2a2a2a;
+  --color-tertiary-fixed: #e4e2dc;
+  --color-on-tertiary-fixed-variant: #474743;
+  --color-on-primary: #1a00a6;
+  --color-on-background: #e5e2e1;
+  --color-outline-variant: #464556;
+  --color-on-primary-fixed: #0d006a;
+  --color-on-error-container: #ffdad6;
+  --color-surface-tint: #c2c1ff;
+  --color-secondary-container: #8cce00;
+  --color-on-surface: #e5e2e1;
+  --color-primary-container: #4f46ff;
+  --color-on-secondary-container: #365300;
+  --color-primary-fixed: #e2dfff;
+  --color-on-tertiary-container: #e6e4de;
+  --color-surface-container-lowest: #0e0e0e;
+  --color-on-secondary-fixed: #121f00;
+  --color-on-secondary-fixed-variant: #334f00;
+  --color-surface-container-highest: #353534;
+  --color-background: #080808;
+  --color-inverse-surface: #e5e2e1;
+  --color-on-primary-container: #e5e2ff;
+  --color-surface-variant: #353534;
+  --color-inverse-on-surface: #313030;
+  --color-secondary: #a6eb30;
+  --color-outline: #908fa2;
+  --color-surface: #131313;
+  --color-surface-bright: #3a3939;
+  --color-error-container: #93000a;
+  --color-on-error: #690005;
+  --color-on-tertiary-fixed: #1b1c18;
+  --color-tertiary-container: #666661;
+  --color-tertiary-fixed-dim: #c8c6c1;
+  --color-surface-dim: #131313;
+  --color-on-tertiary: #30312d;
+  --color-surface-container: #201f1f;
+  --color-tertiary: #c8c6c1;
+  --color-primary-fixed-dim: #c2c1ff;
+  --color-secondary-fixed-dim: #96da19;
+  --color-primary: #c2c1ff;
+  --color-void-blue: #4F46FF;
+  --color-neon-green: #B8FF44;
+  --color-matte-black: #080808;
+  --color-bone: #F0EEE8;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-bone);
+  overflow-x: hidden;
+}
+
+/* Base styles for noise and liquid glass effects */
+.noise-overlay {
+  position: fixed;
+  top: 0; left: 0; width: 100%; height: 100%;
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0.04;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+}
+
+.liquid-glass {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: inset 2px 2px 0px 0px rgba(255, 255, 255, 0.1);
+}
+
+@keyframes customMarquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-33.3333%); }
+}
+
+.animate-marquee-css {
+  animation: customMarquee 18s linear infinite;
+}
+
+.vertical-text {
+  writing-mode: vertical-rl;
+}
+
+.text-outline {
+  -webkit-text-stroke: 1px rgba(240, 238, 232, 0.3);
+  color: transparent;
+}
